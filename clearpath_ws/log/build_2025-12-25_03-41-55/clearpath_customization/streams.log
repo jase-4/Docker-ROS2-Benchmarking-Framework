@@ -1,0 +1,61 @@
+[0.520s] Invoking command in '/root/clearpath_ws/build/clearpath_customization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/slam_benchmark:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake /root/clearpath_ws/src/clearpath_nodes/clearpath_common/clearpath_customization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/clearpath_ws/install/clearpath_customization
+[0.591s] -- The C compiler identification is GNU 13.3.0
+[0.651s] -- The CXX compiler identification is GNU 13.3.0
+[0.671s] -- Detecting C compiler ABI info
+[0.767s] -- Detecting C compiler ABI info - done
+[0.778s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.779s] -- Detecting C compile features
+[0.779s] -- Detecting C compile features - done
+[0.788s] -- Detecting CXX compiler ABI info
+[0.923s] -- Detecting CXX compiler ABI info - done
+[0.942s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.943s] -- Detecting CXX compile features
+[0.944s] -- Detecting CXX compile features - done
+[0.952s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.309s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.425s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.540s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[1.738s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.738s] -- Configured 'flake8' exclude dirs and/or files: 
+[1.740s] -- Added test 'lint_cmake' to check CMake code style
+[1.741s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.746s] -- Added test 'xmllint' to check XML markup files
+[1.750s] -- Configuring done (1.2s)
+[1.755s] -- Generating done (0.0s)
+[1.757s] -- Build files have been written to: /root/clearpath_ws/build/clearpath_customization
+[1.767s] Invoked command in '/root/clearpath_ws/build/clearpath_customization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/slam_benchmark:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake /root/clearpath_ws/src/clearpath_nodes/clearpath_common/clearpath_customization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/root/clearpath_ws/install/clearpath_customization
+[1.769s] Invoking command in '/root/clearpath_ws/build/clearpath_customization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/slam_benchmark:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_customization -- -j12 -l12
+[1.832s] Invoked command in '/root/clearpath_ws/build/clearpath_customization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/slam_benchmark:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_customization -- -j12 -l12
+[1.833s] Invoking command in '/root/clearpath_ws/build/clearpath_customization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/slam_benchmark:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_customization
+[1.846s] -- Install configuration: ""
+[1.847s] -- Execute custom install script
+[1.848s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/lib/clearpath_customization/generate_bringup
+[1.862s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/lib/clearpath_customization/generate_description
+[1.872s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/CMakeLists.txt
+[1.885s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/LICENSE
+[1.899s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/config/device.yaml
+[1.912s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/launch/device.launch.py
+[1.924s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/launch/project_bringup.launch.py
+[1.938s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_bringup/package.xml
+[1.951s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/CMakeLists.txt
+[1.965s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/LICENSE
+[1.978s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/meshes/donut.stl
+[1.992s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/package.xml
+[2.004s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/urdf/donut.urdf.xacro
+[2.018s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/project_description/urdf/project_description.urdf.xacro
+[2.031s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/ament_index/resource_index/package_run_dependencies/clearpath_customization
+[2.044s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/ament_index/resource_index/parent_prefix_path/clearpath_customization
+[2.057s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/ament_prefix_path.sh
+[2.070s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/ament_prefix_path.dsv
+[2.084s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/path.sh
+[2.097s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/environment/path.dsv
+[2.112s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.bash
+[2.124s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.sh
+[2.135s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.zsh
+[2.149s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/local_setup.dsv
+[2.160s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/package.dsv
+[2.173s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/ament_index/resource_index/packages/clearpath_customization
+[2.188s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/cmake/clearpath_customizationConfig.cmake
+[2.200s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/cmake/clearpath_customizationConfig-version.cmake
+[2.213s] -- Symlinking: /root/clearpath_ws/install/clearpath_customization/share/clearpath_customization/package.xml
+[2.228s] Invoked command in '/root/clearpath_ws/build/clearpath_customization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/slam_benchmark:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_customization

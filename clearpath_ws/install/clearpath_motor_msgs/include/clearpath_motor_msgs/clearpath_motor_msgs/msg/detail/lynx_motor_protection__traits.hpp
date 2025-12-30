@@ -1,0 +1,1 @@
+/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_cpp/clearpath_motor_msgs/msg/detail/lynx_motor_protection__traits.hpp

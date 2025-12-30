@@ -1,0 +1,357 @@
+[0.627s] Invoking command in '/root/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[1.083s] [  0%] Built target clearpath_motor_msgs__rosidl_generator_type_description
+[1.083s] [  0%] Built target ament_cmake_python_symlink_clearpath_motor_msgs
+[1.083s] [ 27%] Built target clearpath_motor_msgs__rosidl_generator_c
+[1.586s] running egg_info
+[1.586s] writing clearpath_motor_msgs.egg-info/PKG-INFO
+[1.586s] writing dependency_links to clearpath_motor_msgs.egg-info/dependency_links.txt
+[1.586s] writing top-level names to clearpath_motor_msgs.egg-info/top_level.txt
+[1.642s] reading manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[1.646s] writing manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[1.769s] [ 27%] Built target ament_cmake_python_build_clearpath_motor_msgs_egg
+[1.888s] [ 37%] Built target clearpath_motor_msgs__rosidl_typesupport_c
+[2.013s] [ 47%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_c
+[2.134s] [ 57%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_c
+[2.192s] [ 57%] Built target clearpath_motor_msgs__cpp
+[2.288s] [ 67%] Built target clearpath_motor_msgs__rosidl_typesupport_cpp
+[2.401s] [ 77%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_cpp
+[2.525s] [ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp
+[2.580s] [ 86%] Built target clearpath_motor_msgs
+[2.637s] [ 87%] Built target clearpath_motor_msgs__py
+[2.726s] [ 96%] Built target clearpath_motor_msgs__rosidl_generator_py
+[2.803s] [ 97%] Built target clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c
+[2.871s] [ 98%] Built target clearpath_motor_msgs_s__rosidl_typesupport_c
+[2.952s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_introspection_c
+[2.974s] Invoked command in '/root/clearpath_ws/build/clearpath_motor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[2.977s] Invoking command in '/root/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_motor_msgs
+[3.002s] -- Install configuration: ""
+[3.002s] -- Execute custom install script
+[3.003s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/rosidl_interfaces/clearpath_motor_msgs
+[3.003s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxCalibrate.json
+[3.003s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxUpdate.json
+[3.003s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxDebug.json
+[3.004s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxFeedback.json
+[3.005s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMotorProtection.json
+[3.005s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiDebug.json
+[3.006s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiFeedback.json
+[3.011s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiStatus.json
+[3.011s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxStatus.json
+[3.012s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxSystemProtection.json
+[3.012s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaFeedback.json
+[3.012s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaStatus.json
+[3.012s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiFeedback.json
+[3.012s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiStatus.json
+[3.015s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__functions.h
+[3.015s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__struct.h
+[3.016s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.h
+[3.021s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__functions.h
+[3.021s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__struct.h
+[3.022s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__type_support.h
+[3.022s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_calibrate.h
+[3.022s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_update.h
+[3.022s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__functions.h
+[3.022s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__struct.h
+[3.023s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.h
+[3.023s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__functions.h
+[3.024s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__struct.h
+[3.024s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.h
+[3.026s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__functions.h
+[3.026s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__struct.h
+[3.027s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.h
+[3.027s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__functions.h
+[3.027s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__struct.h
+[3.027s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.h
+[3.027s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__functions.h
+[3.027s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__struct.h
+[3.028s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.h
+[3.028s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__functions.h
+[3.029s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__struct.h
+[3.034s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__functions.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__struct.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__type_support.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__functions.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__struct.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__functions.h
+[3.035s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__struct.h
+[3.036s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.h
+[3.036s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__functions.h
+[3.036s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__struct.h
+[3.036s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.h
+[3.036s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__functions.h
+[3.036s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__struct.h
+[3.037s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.h
+[3.038s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__functions.h
+[3.038s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__struct.h
+[3.039s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__type_support.h
+[3.043s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_debug.h
+[3.043s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_feedback.h
+[3.043s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_motor_protection.h
+[3.043s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_debug.h
+[3.044s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_feedback.h
+[3.044s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_status.h
+[3.044s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_status.h
+[3.044s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_system_protection.h
+[3.044s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_feedback.h
+[3.044s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_feedback.h
+[3.044s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_status.h
+[3.045s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_status.h
+[3.045s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_generator_c__visibility_control.h
+[3.045s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/library_path.sh
+[3.046s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/library_path.dsv
+[3.049s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_fastrtps_c.h
+[3.054s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_fastrtps_c.h
+[3.054s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_fastrtps_c.h
+[3.055s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_fastrtps_c.h
+[3.055s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_fastrtps_c.h
+[3.057s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_fastrtps_c.h
+[3.057s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_fastrtps_c.h
+[3.057s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_fastrtps_c.h
+[3.058s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_fastrtps_c.h
+[3.058s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_fastrtps_c.h
+[3.058s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_fastrtps_c.h
+[3.058s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_fastrtps_c.h
+[3.058s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_fastrtps_c.h
+[3.058s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_fastrtps_c.h
+[3.058s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.060s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__builder.hpp
+[3.061s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__struct.hpp
+[3.061s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__traits.hpp
+[3.062s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__type_support.hpp
+[3.062s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__builder.hpp
+[3.063s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__struct.hpp
+[3.064s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__traits.hpp
+[3.067s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__type_support.hpp
+[3.067s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_calibrate.hpp
+[3.068s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/lynx_update.hpp
+[3.068s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__builder.hpp
+[3.068s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__struct.hpp
+[3.068s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__traits.hpp
+[3.069s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__type_support.hpp
+[3.069s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__builder.hpp
+[3.069s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__struct.hpp
+[3.069s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__traits.hpp
+[3.069s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__type_support.hpp
+[3.071s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__builder.hpp
+[3.072s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__struct.hpp
+[3.072s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__traits.hpp
+[3.073s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__type_support.hpp
+[3.074s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__builder.hpp
+[3.074s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__struct.hpp
+[3.077s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__traits.hpp
+[3.077s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__type_support.hpp
+[3.077s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__builder.hpp
+[3.078s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__struct.hpp
+[3.078s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__traits.hpp
+[3.078s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__type_support.hpp
+[3.078s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__builder.hpp
+[3.079s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__struct.hpp
+[3.079s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__traits.hpp
+[3.080s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__type_support.hpp
+[3.080s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__builder.hpp
+[3.081s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__struct.hpp
+[3.082s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__traits.hpp
+[3.083s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__type_support.hpp
+[3.083s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__builder.hpp
+[3.083s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__struct.hpp
+[3.084s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__traits.hpp
+[3.084s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__type_support.hpp
+[3.089s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__builder.hpp
+[3.089s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__struct.hpp
+[3.089s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__traits.hpp
+[3.089s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__type_support.hpp
+[3.089s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__builder.hpp
+[3.090s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__struct.hpp
+[3.090s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__traits.hpp
+[3.090s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__type_support.hpp
+[3.091s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__builder.hpp
+[3.091s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__struct.hpp
+[3.092s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__traits.hpp
+[3.092s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__type_support.hpp
+[3.093s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__builder.hpp
+[3.093s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__struct.hpp
+[3.094s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__traits.hpp
+[3.094s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__type_support.hpp
+[3.094s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_debug.hpp
+[3.096s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_feedback.hpp
+[3.096s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_motor_protection.hpp
+[3.096s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_debug.hpp
+[3.097s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_feedback.hpp
+[3.097s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_multi_status.hpp
+[3.097s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_status.hpp
+[3.097s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/lynx_system_protection.hpp
+[3.098s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_feedback.hpp
+[3.099s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_feedback.hpp
+[3.099s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_multi_status.hpp
+[3.100s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/puma_status.hpp
+[3.101s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.104s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_fastrtps_cpp.hpp
+[3.105s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_fastrtps_cpp.hpp
+[3.105s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_fastrtps_cpp.hpp
+[3.105s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[3.106s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_fastrtps_cpp.hpp
+[3.110s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_fastrtps_cpp.hpp
+[3.112s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[3.112s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_fastrtps_cpp.hpp
+[3.113s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_fastrtps_cpp.hpp
+[3.113s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_fastrtps_cpp.hpp
+[3.113s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[3.113s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_fastrtps_cpp.hpp
+[3.113s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_fastrtps_cpp.hpp
+[3.113s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_fastrtps_cpp.hpp
+[3.113s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.115s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_introspection_c.h
+[3.115s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_introspection_c.h
+[3.115s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_introspection_c.h
+[3.116s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_introspection_c.h
+[3.122s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_introspection_c.h
+[3.123s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_introspection_c.h
+[3.123s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_introspection_c.h
+[3.123s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.123s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_calibrate__rosidl_typesupport_introspection_cpp.hpp
+[3.124s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/action/detail/lynx_update__rosidl_typesupport_introspection_cpp.hpp
+[3.124s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_debug__rosidl_typesupport_introspection_cpp.hpp
+[3.125s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_feedback__rosidl_typesupport_introspection_cpp.hpp
+[3.125s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_motor_protection__rosidl_typesupport_introspection_cpp.hpp
+[3.126s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_debug__rosidl_typesupport_introspection_cpp.hpp
+[3.126s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_feedback__rosidl_typesupport_introspection_cpp.hpp
+[3.127s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_multi_status__rosidl_typesupport_introspection_cpp.hpp
+[3.127s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_status__rosidl_typesupport_introspection_cpp.hpp
+[3.128s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/lynx_system_protection__rosidl_typesupport_introspection_cpp.hpp
+[3.128s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_feedback__rosidl_typesupport_introspection_cpp.hpp
+[3.128s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_feedback__rosidl_typesupport_introspection_cpp.hpp
+[3.130s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_multi_status__rosidl_typesupport_introspection_cpp.hpp
+[3.137s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/include/clearpath_motor_msgs/clearpath_motor_msgs/msg/detail/puma_status__rosidl_typesupport_introspection_cpp.hpp
+[3.137s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/pythonpath.sh
+[3.137s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/pythonpath.dsv
+[3.138s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/PKG-INFO
+[3.138s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/SOURCES.txt
+[3.138s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/dependency_links.txt
+[3.138s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs-2.7.0-py3.12.egg-info/top_level.txt
+[3.140s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/__init__.py
+[3.140s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_c.c
+[3.141s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.141s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[3.141s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/__init__.py
+[3.142s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_calibrate.py
+[3.142s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_calibrate_s.c
+[3.143s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_update.py
+[3.147s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action/_lynx_update_s.c
+[3.148s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_c.so
+[3.149s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c.so
+[3.149s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.so
+[3.149s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/__init__.py
+[3.150s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_debug.py
+[3.150s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_debug_s.c
+[3.150s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_feedback.py
+[3.150s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_feedback_s.c
+[3.151s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_motor_protection.py
+[3.151s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_motor_protection_s.c
+[3.152s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_debug.py
+[3.153s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_debug_s.c
+[3.153s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_feedback.py
+[3.153s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_feedback_s.c
+[3.154s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_status.py
+[3.154s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_multi_status_s.c
+[3.157s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_status.py
+[3.158s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_status_s.c
+[3.158s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_system_protection.py
+[3.159s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_lynx_system_protection_s.c
+[3.159s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_feedback.py
+[3.163s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_feedback_s.c
+[3.163s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_feedback.py
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_feedback_s.c
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_status.py
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_multi_status_s.c
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_status.py
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg/_puma_status_s.c
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c.so
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.so
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_c.so
+[3.164s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxCalibrate.idl
+[3.165s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxUpdate.idl
+[3.165s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxDebug.idl
+[3.165s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxFeedback.idl
+[3.166s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMotorProtection.idl
+[3.166s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiDebug.idl
+[3.173s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiFeedback.idl
+[3.173s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiStatus.idl
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxStatus.idl
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxSystemProtection.idl
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaFeedback.idl
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaStatus.idl
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiFeedback.idl
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiStatus.idl
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxCalibrate.action
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/action/LynxUpdate.action
+[3.174s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxDebug.msg
+[3.175s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxFeedback.msg
+[3.175s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMotorProtection.msg
+[3.176s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiDebug.msg
+[3.182s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiFeedback.msg
+[3.182s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxMultiStatus.msg
+[3.182s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxStatus.msg
+[3.182s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/LynxSystemProtection.msg
+[3.182s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaFeedback.msg
+[3.182s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaStatus.msg
+[3.182s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiFeedback.msg
+[3.183s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/msg/PumaMultiStatus.msg
+[3.183s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/package_run_dependencies/clearpath_motor_msgs
+[3.183s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/parent_prefix_path/clearpath_motor_msgs
+[3.183s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/ament_prefix_path.sh
+[3.183s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/ament_prefix_path.dsv
+[3.184s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/path.sh
+[3.185s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/environment/path.dsv
+[3.186s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.bash
+[3.186s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.sh
+[3.191s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.zsh
+[3.192s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/local_setup.dsv
+[3.192s] -- Symlinking: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/package.dsv
+[3.245s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/ament_index/resource_index/packages/clearpath_motor_msgs
+[3.245s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/rosidl_cmake-extras.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgsConfig.cmake
+[3.246s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgsConfig-version.cmake
+[3.247s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/package.xml
+[3.251s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_generator_c.so
+[3.252s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_fastrtps_c.so
+[3.253s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp.so
+[3.254s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_introspection_c.so
+[3.254s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_c.so
+[3.255s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_introspection_cpp.so
+[3.258s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_typesupport_cpp.so
+[3.360s] Listing '/root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs'...
+[3.360s] Listing '/root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/action'...
+[3.360s] Listing '/root/clearpath_ws/install/clearpath_motor_msgs/lib/python3.12/site-packages/clearpath_motor_msgs/msg'...
+[3.374s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/lib/libclearpath_motor_msgs__rosidl_generator_py.so
+[3.374s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_cExport.cmake
+[3.375s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_cExport-noconfig.cmake
+[3.375s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[3.375s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.375s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_cppExport.cmake
+[3.377s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.378s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.378s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cExport.cmake
+[3.378s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.380s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cExport.cmake
+[3.380s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[3.381s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[3.381s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.381s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cppExport.cmake
+[3.381s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/clearpath_motor_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[3.381s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_pyExport.cmake
+[3.381s] -- Up-to-date: /root/clearpath_ws/install/clearpath_motor_msgs/share/clearpath_motor_msgs/cmake/export_clearpath_motor_msgs__rosidl_generator_pyExport-noconfig.cmake
+[3.384s] Invoked command in '/root/clearpath_ws/build/clearpath_motor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_motor_msgs

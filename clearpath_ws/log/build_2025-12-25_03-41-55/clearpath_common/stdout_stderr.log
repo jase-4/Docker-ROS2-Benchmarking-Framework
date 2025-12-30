@@ -1,0 +1,25 @@
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/clearpath_ws/build/clearpath_common
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/launch/platform.launch.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/launch/platform_extras.launch.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/ament_index/resource_index/package_run_dependencies/clearpath_common
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/ament_index/resource_index/parent_prefix_path/clearpath_common
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/environment/ament_prefix_path.sh
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/environment/ament_prefix_path.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/environment/path.sh
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/environment/path.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/local_setup.bash
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/local_setup.sh
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/local_setup.zsh
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/local_setup.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/package.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/ament_index/resource_index/packages/clearpath_common
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/cmake/clearpath_commonConfig.cmake
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/cmake/clearpath_commonConfig-version.cmake
+-- Symlinking: /root/clearpath_ws/install/clearpath_common/share/clearpath_common/package.xml

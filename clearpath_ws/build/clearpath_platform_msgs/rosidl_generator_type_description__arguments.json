@@ -1,0 +1,26 @@
+{
+  "package_name": "clearpath_platform_msgs",
+  "output_dir": "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_type_description/clearpath_platform_msgs",
+  "idl_tuples": [
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/DisplayStatus.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Drive.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/DriveFeedback.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Fans.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Feedback.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Lights.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/PinoutCommand.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/PinoutState.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Power.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/RGB.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Status.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/StopStatus.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:msg/Temperature.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:srv/ConfigureMcu.idl",
+    "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_adapter/clearpath_platform_msgs:srv/SetPinout.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs"
+  ]
+}

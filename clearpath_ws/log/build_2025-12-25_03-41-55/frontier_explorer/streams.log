@@ -1,0 +1,24 @@
+[1.879s] Invoking command in '/root/clearpath_ws/build/frontier_explorer': PYTHONPATH=/root/clearpath_ws/build/frontier_explorer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/frontier_explorer/build --no-deps symlink_data
+[2.393s] running develop
+[2.670s] running egg_info
+[2.670s] creating frontier_explorer.egg-info
+[2.697s] writing frontier_explorer.egg-info/PKG-INFO
+[2.697s] writing dependency_links to frontier_explorer.egg-info/dependency_links.txt
+[2.697s] writing entry points to frontier_explorer.egg-info/entry_points.txt
+[2.697s] writing requirements to frontier_explorer.egg-info/requires.txt
+[2.697s] writing top-level names to frontier_explorer.egg-info/top_level.txt
+[2.697s] writing manifest file 'frontier_explorer.egg-info/SOURCES.txt'
+[2.744s] reading manifest file 'frontier_explorer.egg-info/SOURCES.txt'
+[2.744s] writing manifest file 'frontier_explorer.egg-info/SOURCES.txt'
+[2.769s] running build_ext
+[2.769s] Creating /root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages/frontier-explorer.egg-link (link to .)
+[2.769s] Installing explore script to /root/clearpath_ws/install/frontier_explorer/lib/frontier_explorer
+[2.770s] 
+[2.770s] Installed /root/clearpath_ws/build/frontier_explorer
+[2.771s] running symlink_data
+[2.771s] creating /root/clearpath_ws/install/frontier_explorer/share/ament_index
+[2.771s] creating /root/clearpath_ws/install/frontier_explorer/share/ament_index/resource_index
+[2.771s] creating /root/clearpath_ws/install/frontier_explorer/share/ament_index/resource_index/packages
+[2.771s] symbolically linking /root/clearpath_ws/build/frontier_explorer/resource/frontier_explorer -> /root/clearpath_ws/install/frontier_explorer/share/ament_index/resource_index/packages
+[2.771s] symbolically linking /root/clearpath_ws/build/frontier_explorer/package.xml -> /root/clearpath_ws/install/frontier_explorer/share/frontier_explorer
+[2.840s] Invoked command in '/root/clearpath_ws/build/frontier_explorer' returned '0': PYTHONPATH=/root/clearpath_ws/build/frontier_explorer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/frontier_explorer/build --no-deps symlink_data

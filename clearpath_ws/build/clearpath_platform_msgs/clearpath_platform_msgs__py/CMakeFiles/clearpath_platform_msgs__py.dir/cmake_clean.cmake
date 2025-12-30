@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/_clearpath_platform_msgs_s.ep.rosidl_typesupport_c.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/_clearpath_platform_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/_clearpath_platform_msgs_s.ep.rosidl_typesupport_introspection_c.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/__init__.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_display_status.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_display_status_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_drive.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_drive_feedback.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_drive_feedback_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_drive_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_fans.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_fans_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_feedback.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_feedback_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_lights.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_lights_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_pinout_command.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_pinout_command_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_pinout_state.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_pinout_state_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_power.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_power_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_rgb.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_rgb_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_status.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_status_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_stop_status.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_stop_status_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_temperature.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/msg/_temperature_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/srv/__init__.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/srv/_configure_mcu.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/srv/_configure_mcu_s.c"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/srv/_set_pinout.py"
+  "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_py/clearpath_platform_msgs/srv/_set_pinout_s.c"
+  "CMakeFiles/clearpath_platform_msgs__py"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang )
+  include(CMakeFiles/clearpath_platform_msgs__py.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

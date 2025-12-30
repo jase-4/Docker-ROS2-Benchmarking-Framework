@@ -1,0 +1,11 @@
+CMake Error at ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:302 (message):
+  Could not create symlink
+  '/root/clearpath_ws/install/clearpath_manipulators/share/clearpath_manipulators/package.dsv'
+  pointing to
+  '/root/clearpath_ws/build/clearpath_manipulators/ament_cmake_environment_hooks/package.dsv'
+Call Stack (most recent call first):
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:155 (_ament_cmake_symlink_install_create_symlink)
+  ament_cmake_symlink_install/ament_cmake_symlink_install.cmake:347 (ament_cmake_symlink_install_files)
+  cmake_install.cmake:46 (include)
+
+

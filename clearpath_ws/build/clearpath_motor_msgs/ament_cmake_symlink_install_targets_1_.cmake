@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/clearpath_motor_msgs_s__rosidl_typesupport_introspection_c.so" "TARGETS" "clearpath_motor_msgs_s__rosidl_typesupport_introspection_c" "DESTINATION" "lib/python3.12/site-packages/clearpath_motor_msgs")

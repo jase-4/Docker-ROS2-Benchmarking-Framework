@@ -1,0 +1,73 @@
+[0.481s] Invoking command in '/root/clearpath_ws/build/clearpath_sensors_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_sensors_description -- -j12 -l12
+[0.747s] Invoked command in '/root/clearpath_ws/build/clearpath_sensors_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_sensors_description -- -j12 -l12
+[0.748s] Invoking command in '/root/clearpath_ws/build/clearpath_sensors_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_sensors_description
+[0.776s] -- Install configuration: ""
+[0.776s] -- Execute custom install script
+[0.776s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/axis_dome.stl
+[0.776s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/axis_q62_base.stl
+[0.776s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/axis_q62_top.stl
+[0.781s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/fixposition.stl
+[0.786s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/flir_blackfly.stl
+[0.787s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/gnss_helical.stl
+[0.788s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/gnss_patch.stl
+[0.789s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/gnss_spherical.stl
+[0.790s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/hokuyo_ust.stl
+[0.791s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/hokuyo_utm30.stl
+[0.797s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/novatel_smart6.stl
+[0.799s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/novatel_smart7.stl
+[0.801s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/oakd_lite.dae
+[0.803s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/oakd_pro.dae
+[0.804s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/oakd_pro_w_poe.dae
+[0.806s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_base.dae
+[0.807s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_fins.dae
+[0.807s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_halo.dae
+[0.808s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/ouster/os1_lidar.dae
+[0.810s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/seyond_robin_w.stl
+[0.816s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/sick_lms1xx_collision.stl
+[0.816s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/meshes/sick_lms1xx_small.dae
+[0.816s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis/axis_dome_fixed.urdf.xacro
+[0.816s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis/axis_dome_ptz.urdf.xacro
+[0.817s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis/axis_q62.urdf.xacro
+[0.819s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/axis_camera.urdf.xacro
+[0.821s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/chrobotics_um6.urdf.xacro
+[0.821s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/fixposition.urdf.xacro
+[0.823s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/flir_blackfly.urdf.xacro
+[0.823s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/garmin_18x.urdf.xacro
+[0.824s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/gnss_antenna.urdf.xacro
+[0.824s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/hokuyo_ust.urdf.xacro
+[0.825s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d415.urdf.xacro
+[0.826s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d435.urdf.xacro
+[0.831s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d435i.urdf.xacro
+[0.831s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d455.urdf.xacro
+[0.831s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel/d456.urdf.xacro
+[0.832s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/intel_realsense.urdf.xacro
+[0.832s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/luxonis_oakd.urdf.xacro
+[0.832s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/microstrain_gq7.urdf.xacro
+[0.832s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/microstrain_imu.urdf.xacro
+[0.832s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/novatel_smart6.urdf.xacro
+[0.832s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/novatel_smart7.urdf.xacro
+[0.832s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/ouster_os1.urdf.xacro
+[0.833s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/phidgets_spatial.urdf.xacro
+[0.834s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/redshift_um7.urdf.xacro
+[0.834s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/seyond_lidar.urdf.xacro
+[0.834s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/sick_lms1xx.urdf.xacro
+[0.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/stereolabs_zed.urdf.xacro
+[0.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/swiftnav_duro.urdf.xacro
+[0.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/velodyne_lidar.urdf.xacro
+[0.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/urdf/wiferion.urdf.xacro
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/ament_index/resource_index/package_run_dependencies/clearpath_sensors_description
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/ament_index/resource_index/parent_prefix_path/clearpath_sensors_description
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/ament_prefix_path.sh
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/ament_prefix_path.dsv
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/path.sh
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/environment/path.dsv
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.bash
+[0.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.sh
+[0.837s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.zsh
+[0.837s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/local_setup.dsv
+[0.837s] -- Symlinking: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/package.dsv
+[0.881s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/ament_index/resource_index/packages/clearpath_sensors_description
+[0.881s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/cmake/clearpath_sensors_descriptionConfig.cmake
+[0.882s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/cmake/clearpath_sensors_descriptionConfig-version.cmake
+[0.882s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_sensors_description/share/clearpath_sensors_description/package.xml
+[0.909s] Invoked command in '/root/clearpath_ws/build/clearpath_sensors_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_sensors_description

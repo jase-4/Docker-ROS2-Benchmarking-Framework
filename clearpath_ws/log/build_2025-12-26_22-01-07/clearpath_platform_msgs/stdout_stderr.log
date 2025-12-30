@@ -1,0 +1,6 @@
+CMake Error: failed to create symbolic link '/root/clearpath_ws/build/clearpath_platform_msgs/ament_cmake_python/clearpath_platform_msgs/clearpath_platform_msgs': File exists
+gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_clearpath_platform_msgs.dir/build.make:70: CMakeFiles/ament_cmake_python_symlink_clearpath_platform_msgs] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:452: CMakeFiles/ament_cmake_python_symlink_clearpath_platform_msgs.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake: *** [Makefile:146: all] Error 2
+[  0%] Built target clearpath_platform_msgs__rosidl_generator_type_description

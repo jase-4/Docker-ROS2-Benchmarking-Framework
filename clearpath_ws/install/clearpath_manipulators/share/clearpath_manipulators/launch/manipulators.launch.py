@@ -1,0 +1,1 @@
+/root/clearpath_ws/src/clearpath_nodes/clearpath_common/clearpath_manipulators/launch/manipulators.launch.py

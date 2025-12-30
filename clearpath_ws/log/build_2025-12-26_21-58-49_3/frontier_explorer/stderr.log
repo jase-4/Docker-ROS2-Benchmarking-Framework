@@ -1,0 +1,2 @@
+/usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for clearpath-config 2.8.1 (/root/clearpath_ws/build/clearpath_config)
+  self.local_index = Environment(self.shadow_path + sys.path)

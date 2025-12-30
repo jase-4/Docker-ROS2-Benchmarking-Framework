@@ -1,0 +1,84 @@
+# Base image
+FROM ubuntu:24.04
+
+ENV DEBIAN_FRONTEND=noninteractive
+ENV ROS_DISTRO=jazzy
+
+# Install essential tools
+RUN apt-get update && apt-get install -y \
+    curl \
+    gnupg2 \
+    lsb-release \
+    sudo \
+    build-essential \
+    git \
+    software-properties-common \
+    wget \
+    python3-pip \
+    python3-setuptools \
+    python3-venv \
+    mesa-utils \
+    && rm -rf /var/lib/apt/lists/*
+
+# Setup ROS 2 sources and keys
+RUN echo "deb [arch=$(dpkg --print-architecture)] http://packages.ros.org/ros2/ubuntu $(lsb_release -cs) main" \
+    > /etc/apt/sources.list.d/ros2-latest.list && \
+    curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | apt-key add - && \
+    apt-get update && \
+    apt-get install -y \
+        ros-jazzy-desktop \
+        ros-jazzy-ros-gz \
+        ros-jazzy-clearpath-simulator \
+        ros-jazzy-navigation2 \
+        ros-jazzy-nav2-bringup \
+        ros-jazzy-topic-tools \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install Gazebo keys and Gazebo itself
+RUN curl -fsSL https://packages.osrfoundation.org/gazebo.gpg \
+    -o /usr/share/keyrings/pkgs-osrf-archive-keyring.gpg && \
+    echo "deb [signed-by=/usr/share/keyrings/pkgs-osrf-archive-keyring.gpg] http://packages.osrfoundation.org/gazebo/ubuntu-stable $(lsb_release -cs) main" \
+    | tee /etc/apt/sources.list.d/gazebo-stable.list > /dev/null && \
+    apt-get update && \
+    apt-get install -y gz-harmonic \
+    && rm -rf /var/lib/apt/lists/*
+
+# Install ROS 2 Python tools via pip
+RUN apt-get update && apt-get install -y \
+    ros-${ROS_DISTRO}-ament-cmake \
+    python3-vcstool \
+    python3-colcon-common-extensions \
+    python3-rosdep \
+    && rm -rf /var/lib/apt/lists/*
+
+# Source ROS 2 in bash
+RUN echo "source /opt/ros/jazzy/setup.bash" >> /root/.bashrc
+
+# Workspace setup
+RUN mkdir -p /root/clearpath_ws/src
+WORKDIR /root/clearpath_ws
+
+
+# Copy robot.yaml and dependencies.repos (optional if you want defaults)
+# COPY robot.yaml /root/clearpath_ws/robot.yaml
+# COPY dependencies.repos /root/clearpath_ws/dependencies.repos
+
+
+RUN /bin/bash -c "source /opt/ros/jazzy/setup.bash && colcon build --symlink-install"
+
+# Import repositories from dependencies.repos
+#RUN vcs import src < dependencies.repos
+
+# Initialize rosdep and install dependencies
+RUN rosdep init || true && \
+    rosdep update && \
+    rosdep install -r --from-paths src --ignore-src -y
+
+# # Build the workspace
+ RUN colcon build --symlink-install
+
+# Source the workspace in bash
+RUN echo "source /root/clearpath_ws/install/setup.bash" >> /root/.bashrc
+
+# Default command
+CMD ["/bin/bash"]

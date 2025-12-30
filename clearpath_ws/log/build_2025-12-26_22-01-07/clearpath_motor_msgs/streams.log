@@ -1,0 +1,24 @@
+[0.777s] Invoking command in '/root/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[1.332s] [  0%] Built target clearpath_motor_msgs__rosidl_generator_type_description
+[1.332s] [  0%] Built target ament_cmake_python_symlink_clearpath_motor_msgs
+[1.332s] [  7%] Built target clearpath_motor_msgs__cpp
+[1.332s] [ 27%] Built target clearpath_motor_msgs__rosidl_generator_c
+[1.332s] [ 47%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_c
+[1.332s] [ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_c
+[1.333s] [ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_cpp
+[1.333s] [ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp
+[1.333s] [ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_c
+[1.333s] [ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_cpp
+[1.333s] [ 86%] Built target clearpath_motor_msgs
+[1.333s] [ 87%] Built target clearpath_motor_msgs__py
+[1.333s] [ 96%] Built target clearpath_motor_msgs__rosidl_generator_py
+[1.333s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c
+[1.334s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_introspection_c
+[1.334s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_c
+[1.466s] running egg_info
+[1.514s] writing clearpath_motor_msgs.egg-info/PKG-INFO
+[1.514s] writing dependency_links to clearpath_motor_msgs.egg-info/dependency_links.txt
+[1.514s] writing top-level names to clearpath_motor_msgs.egg-info/top_level.txt
+[1.626s] reading manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[1.629s] writing manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[1.679s] [ 27%] Built target ament_cmake_python_build_clearpath_motor_msgs_egg

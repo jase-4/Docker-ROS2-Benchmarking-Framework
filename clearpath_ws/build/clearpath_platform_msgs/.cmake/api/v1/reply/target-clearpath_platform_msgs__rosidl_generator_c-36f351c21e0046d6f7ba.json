@@ -1,0 +1,1284 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "libclearpath_platform_msgs__rosidl_generator_c.so"
+		}
+	],
+	"backtrace" : 5,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include",
+			"ament_execute_extensions",
+			"rosidl_generate_interfaces",
+			"_install",
+			"ament_cmake_symlink_install_targets",
+			"install",
+			"target_link_libraries",
+			"set_target_properties",
+			"find_package",
+			"add_dependencies",
+			"add_definitions",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"/opt/ros/jazzy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake",
+			"/opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake",
+			"/opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake",
+			"CMakeLists.txt",
+			"/opt/ros/jazzy/share/ament_cmake_core/cmake/symlink_install/ament_cmake_symlink_install_targets.cmake",
+			"/opt/ros/jazzy/share/ament_cmake_core/cmake/symlink_install/install.cmake",
+			"/opt/ros/jazzy/share/rcutils/cmake/rcutilsExport.cmake",
+			"/opt/ros/jazzy/share/rcutils/cmake/ament_cmake_export_targets-extras.cmake",
+			"/opt/ros/jazzy/share/rcutils/cmake/rcutilsConfig.cmake",
+			"/opt/ros/jazzy/share/rosidl_runtime_c/cmake/ament_cmake_export_dependencies-extras.cmake",
+			"/opt/ros/jazzy/share/rosidl_runtime_c/cmake/rosidl_runtime_cConfig.cmake",
+			"/opt/ros/jazzy/share/builtin_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake",
+			"/opt/ros/jazzy/share/builtin_interfaces/cmake/builtin_interfacesConfig.cmake",
+			"/opt/ros/jazzy/share/std_msgs/cmake/ament_cmake_export_dependencies-extras.cmake",
+			"/opt/ros/jazzy/share/std_msgs/cmake/std_msgsConfig.cmake",
+			"/opt/ros/jazzy/share/ament_cmake_ros/cmake/ament_cmake_ros-extras.cmake",
+			"/opt/ros/jazzy/share/ament_cmake_ros/cmake/ament_cmake_rosConfig.cmake",
+			"/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_c/cmake/rosidl_typesupport_fastrtps_c_generate_interfaces.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 3
+			},
+			{
+				"command" : 3,
+				"file" : 3,
+				"line" : 18,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 280,
+				"parent" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 48,
+				"parent" : 2
+			},
+			{
+				"file" : 0,
+				"parent" : 3
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 143,
+				"parent" : 4
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 200,
+				"parent" : 4
+			},
+			{
+				"command" : 5,
+				"file" : 5,
+				"line" : 37,
+				"parent" : 6
+			},
+			{
+				"command" : 4,
+				"file" : 4,
+				"line" : 50,
+				"parent" : 7
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 165,
+				"parent" : 4
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 165,
+				"parent" : 4
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 165,
+				"parent" : 4
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 170,
+				"parent" : 4
+			},
+			{
+				"command" : 9,
+				"file" : 3,
+				"line" : 14,
+				"parent" : 0
+			},
+			{
+				"file" : 14,
+				"parent" : 13
+			},
+			{
+				"command" : 1,
+				"file" : 14,
+				"line" : 41,
+				"parent" : 14
+			},
+			{
+				"file" : 13,
+				"parent" : 15
+			},
+			{
+				"command" : 9,
+				"file" : 13,
+				"line" : 21,
+				"parent" : 16
+			},
+			{
+				"file" : 12,
+				"parent" : 17
+			},
+			{
+				"command" : 1,
+				"file" : 12,
+				"line" : 41,
+				"parent" : 18
+			},
+			{
+				"file" : 11,
+				"parent" : 19
+			},
+			{
+				"command" : 9,
+				"file" : 11,
+				"line" : 21,
+				"parent" : 20
+			},
+			{
+				"file" : 10,
+				"parent" : 21
+			},
+			{
+				"command" : 1,
+				"file" : 10,
+				"line" : 41,
+				"parent" : 22
+			},
+			{
+				"file" : 9,
+				"parent" : 23
+			},
+			{
+				"command" : 9,
+				"file" : 9,
+				"line" : 21,
+				"parent" : 24
+			},
+			{
+				"file" : 8,
+				"parent" : 25
+			},
+			{
+				"command" : 1,
+				"file" : 8,
+				"line" : 41,
+				"parent" : 26
+			},
+			{
+				"file" : 7,
+				"parent" : 27
+			},
+			{
+				"command" : 1,
+				"file" : 7,
+				"line" : 9,
+				"parent" : 28
+			},
+			{
+				"file" : 6,
+				"parent" : 29
+			},
+			{
+				"command" : 8,
+				"file" : 6,
+				"line" : 61,
+				"parent" : 30
+			},
+			{
+				"command" : 10,
+				"file" : 0,
+				"line" : 174,
+				"parent" : 4
+			},
+			{
+				"command" : 8,
+				"file" : 0,
+				"line" : 152,
+				"parent" : 4
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 48,
+				"parent" : 2
+			},
+			{
+				"file" : 17,
+				"parent" : 34
+			},
+			{
+				"command" : 9,
+				"file" : 17,
+				"line" : 21,
+				"parent" : 35
+			},
+			{
+				"file" : 16,
+				"parent" : 36
+			},
+			{
+				"command" : 1,
+				"file" : 16,
+				"line" : 41,
+				"parent" : 37
+			},
+			{
+				"file" : 15,
+				"parent" : 38
+			},
+			{
+				"command" : 11,
+				"file" : 15,
+				"line" : 25,
+				"parent" : 39
+			},
+			{
+				"command" : 12,
+				"file" : 0,
+				"line" : 158,
+				"parent" : 4
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-std=gnu11 -fPIC"
+				},
+				{
+					"backtrace" : 33,
+					"fragment" : "-Wall"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"define" : "ROSIDL_GENERATOR_C_BUILDING_DLL_clearpath_platform_msgs"
+				},
+				{
+					"backtrace" : 40,
+					"define" : "ROS_PACKAGE_NAME=\"clearpath_platform_msgs\""
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 41,
+					"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/jazzy/include/std_msgs"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/jazzy/include/builtin_interfaces"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/jazzy/include/rosidl_runtime_c"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/jazzy/include/rcutils"
+				},
+				{
+					"backtrace" : 9,
+					"isSystem" : true,
+					"path" : "/opt/ros/jazzy/include/rosidl_typesupport_interface"
+				},
+				{
+					"backtrace" : 10,
+					"isSystem" : true,
+					"path" : "/opt/ros/jazzy/include/service_msgs"
+				}
+			],
+			"language" : "C",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					33
+				],
+				"standard" : "11"
+			},
+			"sourceIndexes" : 
+			[
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 32,
+			"id" : "clearpath_platform_msgs__rosidl_generator_type_description::@6890427a1f51a3e7e1df"
+		}
+	],
+	"id" : "clearpath_platform_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 8,
+				"path" : "lib"
+			},
+			{
+				"backtrace" : 8,
+				"path" : "lib"
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/root/clearpath_ws/install/clearpath_platform_msgs"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/opt/ros/jazzy/lib:",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 9,
+				"fragment" : "/opt/ros/jazzy/lib/libstd_msgs__rosidl_generator_c.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 10,
+				"fragment" : "/opt/ros/jazzy/lib/libservice_msgs__rosidl_generator_c.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 11,
+				"fragment" : "/opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_generator_c.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "/opt/ros/jazzy/lib/librosidl_runtime_c.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 12,
+				"fragment" : "/opt/ros/jazzy/lib/librcutils.so",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 31,
+				"fragment" : "-ldl",
+				"role" : "libraries"
+			}
+		],
+		"language" : "C"
+	},
+	"name" : "clearpath_platform_msgs__rosidl_generator_c",
+	"nameOnDisk" : "libclearpath_platform_msgs__rosidl_generator_c.so",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Header Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45,
+				46,
+				47,
+				48,
+				49,
+				50,
+				51,
+				52,
+				53,
+				54,
+				55,
+				56,
+				57,
+				58,
+				59
+			]
+		},
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				60,
+				61,
+				62,
+				63,
+				64,
+				65,
+				66,
+				67,
+				68,
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78,
+				79,
+				80,
+				81,
+				82,
+				83,
+				84,
+				85,
+				86,
+				87,
+				88,
+				89,
+				90,
+				91,
+				92,
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99,
+				100,
+				101,
+				102,
+				103,
+				104
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				105
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/display_status.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/display_status__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/display_status__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/display_status__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/drive.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/drive_feedback.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive_feedback__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive_feedback__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive_feedback__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/fans.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/fans__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/fans__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/fans__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/feedback.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/feedback__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/feedback__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/feedback__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/lights.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/lights__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/lights__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/lights__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/pinout_command.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_command__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_command__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_command__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/pinout_state.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_state__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_state__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_state__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/power.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/power__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/power__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/power__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/rgb.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/rgb__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/rgb__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/rgb__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/status.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/status__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/status__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/status__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/stop_status.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/stop_status__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/stop_status__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/stop_status__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/temperature.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/temperature__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/temperature__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/temperature__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/configure_mcu.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/configure_mcu__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/configure_mcu__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/configure_mcu__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/set_pinout.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/set_pinout__functions.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/set_pinout__struct.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/set_pinout__type_support.h",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/display_status__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/display_status__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/display_status__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive_feedback__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive_feedback__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/drive_feedback__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/fans__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/fans__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/fans__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/feedback__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/feedback__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/feedback__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/lights__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/lights__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/lights__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_command__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_command__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_command__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_state__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_state__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/pinout_state__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/power__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/power__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/power__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/rgb__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/rgb__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/rgb__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/status__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/status__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/status__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/stop_status__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/stop_status__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/stop_status__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/temperature__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/temperature__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/detail/temperature__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/configure_mcu__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/configure_mcu__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/configure_mcu__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/set_pinout__description.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/set_pinout__functions.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 5,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/srv/detail/set_pinout__type_support.c",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_generator_c/clearpath_platform_msgs/msg/display_status.h.rule",
+			"sourceGroupIndex" : 2
+		}
+	],
+	"type" : "SHARED_LIBRARY"
+}

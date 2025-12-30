@@ -1,0 +1,1 @@
+/root/clearpath_ws/src/clearpath_nodes/clearpath_nav2_demos/launch/nav2.launch.py

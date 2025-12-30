@@ -1,0 +1,1 @@
+/root/clearpath_ws/build/clearpath_platform_msgs/rosidl_typesupport_fastrtps_cpp/clearpath_platform_msgs/msg/detail/pinout_state__rosidl_typesupport_fastrtps_cpp.hpp

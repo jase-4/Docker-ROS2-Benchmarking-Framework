@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_c.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/_clearpath_motor_msgs_s.ep.rosidl_typesupport_introspection_c.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/action/__init__.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/action/_lynx_calibrate.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/action/_lynx_calibrate_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/action/_lynx_update.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/action/_lynx_update_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/__init__.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_debug.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_debug_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_feedback.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_feedback_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_motor_protection.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_motor_protection_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_debug.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_debug_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_feedback.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_feedback_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_status.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_multi_status_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_status.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_status_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_system_protection.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_lynx_system_protection_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_feedback.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_feedback_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_multi_feedback.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_multi_feedback_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_multi_status.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_multi_status_s.c"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_status.py"
+  "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_py/clearpath_motor_msgs/msg/_puma_status_s.c"
+  "CMakeFiles/clearpath_motor_msgs__py"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang )
+  include(CMakeFiles/clearpath_motor_msgs__py.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

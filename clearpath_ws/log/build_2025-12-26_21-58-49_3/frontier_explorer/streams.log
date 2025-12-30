@@ -1,0 +1,19 @@
+[3.542s] Invoking command in '/root/clearpath_ws/build/frontier_explorer': PYTHONPATH=/root/clearpath_ws/build/frontier_explorer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/frontier_explorer/build --no-deps symlink_data
+[4.103s] running develop
+[4.422s] /usr/lib/python3/dist-packages/setuptools/command/easy_install.py:363: UserWarning: Unbuilt egg for clearpath-config 2.8.1 (/root/clearpath_ws/build/clearpath_config)
+[4.422s]   self.local_index = Environment(self.shadow_path + sys.path)
+[4.481s] running egg_info
+[4.517s] writing frontier_explorer.egg-info/PKG-INFO
+[4.518s] writing dependency_links to frontier_explorer.egg-info/dependency_links.txt
+[4.518s] writing entry points to frontier_explorer.egg-info/entry_points.txt
+[4.519s] writing requirements to frontier_explorer.egg-info/requires.txt
+[4.519s] writing top-level names to frontier_explorer.egg-info/top_level.txt
+[4.591s] reading manifest file 'frontier_explorer.egg-info/SOURCES.txt'
+[4.594s] writing manifest file 'frontier_explorer.egg-info/SOURCES.txt'
+[4.630s] running build_ext
+[4.632s] Creating /root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages/frontier-explorer.egg-link (link to .)
+[4.632s] Installing explore script to /root/clearpath_ws/install/frontier_explorer/lib/frontier_explorer
+[4.632s] 
+[4.632s] Installed /root/clearpath_ws/build/frontier_explorer
+[4.632s] running symlink_data
+[4.687s] Invoked command in '/root/clearpath_ws/build/frontier_explorer' returned '0': PYTHONPATH=/root/clearpath_ws/build/frontier_explorer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/frontier_explorer/build --no-deps symlink_data

@@ -1,0 +1,27 @@
+{
+  "package_name": "clearpath_motor_msgs",
+  "output_dir": "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_generator_type_description/clearpath_motor_msgs",
+  "idl_tuples": [
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:action/LynxCalibrate.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:action/LynxUpdate.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxDebug.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxFeedback.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxMotorProtection.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxMultiDebug.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxMultiFeedback.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxMultiStatus.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxStatus.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/LynxSystemProtection.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/PumaFeedback.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/PumaStatus.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/PumaMultiFeedback.idl",
+    "/root/clearpath_ws/build/clearpath_motor_msgs/rosidl_adapter/clearpath_motor_msgs:msg/PumaMultiStatus.idl"
+  ],
+  "include_paths": [
+    "action_msgs:/opt/ros/jazzy/share/action_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "unique_identifier_msgs:/opt/ros/jazzy/share/unique_identifier_msgs",
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "std_msgs:/opt/ros/jazzy/share/std_msgs"
+  ]
+}

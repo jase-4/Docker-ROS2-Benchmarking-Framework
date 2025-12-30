@@ -1,0 +1,22 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/config/a200/localization.yaml
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/config/a200/nav2.yaml
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/config/a200/slam.yaml
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/launch/nav2.launch.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/launch/slam.launch.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/ament_index/resource_index/package_run_dependencies/clearpath_nav2_demos
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/ament_index/resource_index/parent_prefix_path/clearpath_nav2_demos
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/environment/path.sh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/environment/path.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/local_setup.bash
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/local_setup.sh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/local_setup.zsh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/local_setup.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/package.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/ament_index/resource_index/packages/clearpath_nav2_demos
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/cmake/clearpath_nav2_demosConfig.cmake
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/cmake/clearpath_nav2_demosConfig-version.cmake
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_nav2_demos/share/clearpath_nav2_demos/package.xml

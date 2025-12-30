@@ -1,0 +1,17 @@
+[2.832s] Invoking command in '/root/clearpath_ws/build/frontier_explorer': PYTHONPATH=/root/clearpath_ws/build/frontier_explorer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/frontier_explorer/build --no-deps symlink_data
+[3.335s] running develop
+[3.698s] running egg_info
+[3.727s] writing frontier_explorer.egg-info/PKG-INFO
+[3.727s] writing dependency_links to frontier_explorer.egg-info/dependency_links.txt
+[3.728s] writing entry points to frontier_explorer.egg-info/entry_points.txt
+[3.728s] writing requirements to frontier_explorer.egg-info/requires.txt
+[3.728s] writing top-level names to frontier_explorer.egg-info/top_level.txt
+[3.808s] reading manifest file 'frontier_explorer.egg-info/SOURCES.txt'
+[3.809s] writing manifest file 'frontier_explorer.egg-info/SOURCES.txt'
+[3.840s] running build_ext
+[3.840s] Creating /root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages/frontier-explorer.egg-link (link to .)
+[3.841s] Installing explore script to /root/clearpath_ws/install/frontier_explorer/lib/frontier_explorer
+[3.841s] 
+[3.841s] Installed /root/clearpath_ws/build/frontier_explorer
+[3.841s] running symlink_data
+[3.886s] Invoked command in '/root/clearpath_ws/build/frontier_explorer' returned '0': PYTHONPATH=/root/clearpath_ws/build/frontier_explorer/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/frontier_explorer/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/frontier_explorer/build --no-deps symlink_data

@@ -1,0 +1,24 @@
+[1.013s] Invoking command in '/root/clearpath_ws/build/clearpath_motor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_motor_msgs -- -j12 -l12
+[1.654s] [  3%] Built target clearpath_motor_msgs__rosidl_generator_type_description
+[1.654s] [ 29%] Built target ament_cmake_python_symlink_clearpath_motor_msgs
+[1.654s] [ 29%] Built target clearpath_motor_msgs__cpp
+[1.654s] [ 56%] Built target clearpath_motor_msgs__rosidl_generator_c
+[1.654s] [ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_c
+[1.654s] [ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_cpp
+[1.654s] [ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp
+[1.654s] [ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_cpp
+[1.654s] [ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_c
+[1.655s] [ 96%] Built target clearpath_motor_msgs__rosidl_typesupport_c
+[1.655s] [100%] Built target clearpath_motor_msgs
+[1.656s] [100%] Built target clearpath_motor_msgs__py
+[1.656s] [100%] Built target clearpath_motor_msgs__rosidl_generator_py
+[1.656s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_c
+[1.656s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c
+[1.656s] [100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_introspection_c
+[2.140s] running egg_info
+[2.217s] writing clearpath_motor_msgs.egg-info/PKG-INFO
+[2.217s] writing dependency_links to clearpath_motor_msgs.egg-info/dependency_links.txt
+[2.217s] writing top-level names to clearpath_motor_msgs.egg-info/top_level.txt
+[2.436s] reading manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[2.436s] writing manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[2.541s] Built target ament_cmake_python_build_clearpath_motor_msgs_egg

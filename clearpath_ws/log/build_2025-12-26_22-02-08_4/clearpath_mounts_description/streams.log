@@ -1,0 +1,42 @@
+[0.853s] Invoking command in '/root/clearpath_ws/build/clearpath_mounts_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_mounts_description -- -j12 -l12
+[1.716s] Invoked command in '/root/clearpath_ws/build/clearpath_mounts_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --build /root/clearpath_ws/build/clearpath_mounts_description -- -j12 -l12
+[1.716s] Invoking command in '/root/clearpath_ws/build/clearpath_mounts_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_mounts_description
+[1.789s] -- Install configuration: ""
+[1.789s] -- Execute custom install script
+[1.790s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/disk.stl
+[1.790s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/fath_pivot_mount.dae
+[1.800s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/fath_pivot_mount_base.dae
+[1.800s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_20.stl
+[1.801s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_40.stl
+[1.801s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_60.stl
+[1.801s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_extension_80.stl
+[1.805s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_horizontal.stl
+[1.805s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_horizontal_large.stl
+[1.808s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/bracket_vertical.stl
+[1.809s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/riser_1x7.stl
+[1.809s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/pacs/riser_8x7.stl
+[1.834s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/sick_inverted.dae
+[1.834s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/meshes/sick_upright.stl
+[1.834s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/disk.urdf.xacro
+[1.834s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/fath_pivot.urdf.xacro
+[1.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/bracket.urdf.xacro
+[1.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/riser.urdf.xacro
+[1.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/pacs/riser_leg.urdf.xacro
+[1.835s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/post.urdf.xacro
+[1.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/urdf/sick.urdf.xacro
+[1.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/package_run_dependencies/clearpath_mounts_description
+[1.836s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/parent_prefix_path/clearpath_mounts_description
+[1.867s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/ament_prefix_path.sh
+[1.868s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/ament_prefix_path.dsv
+[1.868s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/path.sh
+[1.873s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/environment/path.dsv
+[1.886s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.bash
+[1.886s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.sh
+[1.892s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.zsh
+[1.892s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/local_setup.dsv
+[1.892s] -- Symlinking: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/package.dsv
+[1.993s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/ament_index/resource_index/packages/clearpath_mounts_description
+[1.993s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/cmake/clearpath_mounts_descriptionConfig.cmake
+[1.993s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/cmake/clearpath_mounts_descriptionConfig-version.cmake
+[1.994s] -- Up-to-date symlink: /root/clearpath_ws/install/clearpath_mounts_description/share/clearpath_mounts_description/package.xml
+[2.036s] Invoked command in '/root/clearpath_ws/build/clearpath_mounts_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/root/clearpath_ws/install/frontier_explorer:/root/clearpath_ws/install/clearpath_config:/root/clearpath_ws/install/clearpath_bt_joy:/opt/ros/jazzy /usr/bin/cmake --install /root/clearpath_ws/build/clearpath_mounts_description

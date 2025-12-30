@@ -1,0 +1,9 @@
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/uninstall.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/clearpath_manipulators_uninstall.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/test.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/edit_cache.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/rebuild_cache.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/list_install_components.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/install.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/install/local.dir
+/root/clearpath_ws/build/clearpath_manipulators/CMakeFiles/install/strip.dir

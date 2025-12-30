@@ -1,0 +1,1 @@
+/root/clearpath_ws/build/clearpath_gz/ament_cmake_core/clearpath_gzConfig-version.cmake

@@ -1,0 +1,1 @@
+/root/clearpath_ws/build/clearpath_diagnostics/ament_cmake_environment_hooks/local_setup.zsh

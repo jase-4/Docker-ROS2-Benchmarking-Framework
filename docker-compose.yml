@@ -1,0 +1,148 @@
+version: "3.9"
+
+services:
+  ros2_test_1:
+    container_name: ros2_test_1
+    build:
+      context: ./docker
+      dockerfile: DockerFile.gazebo
+    network_mode: host
+    environment:
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=graphics,utility,compute
+      - GZ_GUI=0
+      - IGN_GUI=0
+      - QT_QPA_PLATFORM=offscreen
+      - ROS_DOMAIN_ID=10
+      - GZ_PARTITION=test_1  
+      - ROS_HOME=/tmp/ros_test_1 
+      - GZ_HOME=/tmp/gz_test_1    
+      - GAZEBO_HEADLESS=true
+      - TEST_ID=test_1
+      - RESULTS_DIR=/results/test_1
+      - OGRE_RTT_MODE=Copy
+      - MESA_LOADER_DRIVER_OVERRIDE=swrast
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ./clearpath_ws:/root/clearpath_ws:ro
+      - ./clearpath:/root/clearpath:rw
+      - ./results:/root/results:rw
+    command: >
+      bash -c "
+        source /opt/ros/jazzy/setup.bash &&
+        source /root/clearpath_ws/install/setup.bash &&
+        
+        ros2 launch frontier_explorer experiment.launch.py
+      "
+
+  ros2_test_2:
+    container_name: ros2_test_2
+    build:
+      context: ./docker
+      dockerfile: DockerFile.gazebo
+    network_mode: host
+    environment:
+      - ROS_DOMAIN_ID=11
+      - GZ_PARTITION=test_2  
+      - ROS_HOME=/tmp/ros_test_2  
+      - GZ_HOME=/tmp/gz_test_2    
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=graphics,utility,compute
+      - GZ_GUI=0
+      - IGN_GUI=0
+      - QT_QPA_PLATFORM=offscreen
+      - GAZEBO_HEADLESS=true
+      - TEST_ID=test_2
+      - RESULTS_DIR=/results/test_2
+      - OGRE_RTT_MODE=Copy 
+      - MESA_LOADER_DRIVER_OVERRIDE=swrast
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ./clearpath_ws:/root/clearpath_ws:ro
+      - ./clearpath:/root/clearpath:rw
+      - ./results:/root/results:rw
+    command: >
+      bash -c "
+        source /opt/ros/jazzy/setup.bash &&
+        
+        source /root/clearpath_ws/install/setup.bash &&
+        
+        ros2 launch frontier_explorer experiment.launch.py
+      "
+
+  ros2_test_3:
+    container_name: ros2_test_3
+    build:
+      context: ./docker
+      dockerfile: DockerFile.gazebo
+    network_mode: host
+    environment:
+      - ROS_DOMAIN_ID=12
+      - GZ_PARTITION=test_3  # 
+      - ROS_HOME=/tmp/ros_test_3 
+      - GZ_HOME=/tmp/gz_test_3   
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=graphics,utility,compute
+      - GZ_GUI=0
+      - IGN_GUI=0
+      - QT_QPA_PLATFORM=offscreen
+      - GAZEBO_HEADLESS=true
+      - TEST_ID=test_3
+      - RESULTS_DIR=/results/test_3
+      - OGRE_RTT_MODE=Copy 
+      - MESA_LOADER_DRIVER_OVERRIDE=swrast 
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ./clearpath_ws:/root/clearpath_ws:ro
+      - ./clearpath:/root/clearpath:ro
+      - ./results:/root/results:rw
+    command: >
+      bash -c "
+        source /opt/ros/jazzy/setup.bash &&
+        source /root/clearpath_ws/install/setup.bash &&
+       
+
+        ros2 launch frontier_explorer experiment.launch.py
+      "
+
+  ros2_test_4:
+    container_name: ros2_test_4
+    build:
+      context: ./docker
+      dockerfile: DockerFile.gazebo
+    network_mode: host
+    environment:
+      - ROS_DOMAIN_ID=13
+      - GZ_PARTITION=test_4 
+      - ROS_HOME=/tmp/ros_test_4  
+      - GZ_HOME=/tmp/gz_test_4   
+      - DISPLAY=${DISPLAY}
+      - QT_X11_NO_MITSHM=1
+      - NVIDIA_VISIBLE_DEVICES=all
+      - NVIDIA_DRIVER_CAPABILITIES=graphics,utility,compute
+      - GZ_GUI=0
+      - IGN_GUI=0
+      - QT_QPA_PLATFORM=offscreen
+      - GAZEBO_HEADLESS=true
+      - TEST_ID=test_4
+      - RESULTS_DIR=/results/test_4
+      - OGRE_RTT_MODE=Copy 
+      - MESA_LOADER_DRIVER_OVERRIDE=swrast 
+    volumes:
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+      - ./clearpath_ws:/root/clearpath_ws:ro
+      - ./clearpath:/root/clearpath:ro
+      - ./results:/root/results:rw
+    command: >
+      bash -c "
+        source /opt/ros/jazzy/setup.bash &&
+        source /root/clearpath_ws/install/setup.bash &&
+        
+        ros2 launch frontier_explorer experiment.launch.py
+      "

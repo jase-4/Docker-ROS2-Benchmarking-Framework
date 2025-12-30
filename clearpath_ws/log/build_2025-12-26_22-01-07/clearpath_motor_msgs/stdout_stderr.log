@@ -1,0 +1,23 @@
+[  0%] Built target clearpath_motor_msgs__rosidl_generator_type_description
+[  0%] Built target ament_cmake_python_symlink_clearpath_motor_msgs
+[  7%] Built target clearpath_motor_msgs__cpp
+[ 27%] Built target clearpath_motor_msgs__rosidl_generator_c
+[ 47%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_c
+[ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_c
+[ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_cpp
+[ 76%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_cpp
+[ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_fastrtps_c
+[ 86%] Built target clearpath_motor_msgs__rosidl_typesupport_introspection_cpp
+[ 86%] Built target clearpath_motor_msgs
+[ 87%] Built target clearpath_motor_msgs__py
+[ 96%] Built target clearpath_motor_msgs__rosidl_generator_py
+[100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_fastrtps_c
+[100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_introspection_c
+[100%] Built target clearpath_motor_msgs_s__rosidl_typesupport_c
+running egg_info
+writing clearpath_motor_msgs.egg-info/PKG-INFO
+writing dependency_links to clearpath_motor_msgs.egg-info/dependency_links.txt
+writing top-level names to clearpath_motor_msgs.egg-info/top_level.txt
+reading manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+writing manifest file 'clearpath_motor_msgs.egg-info/SOURCES.txt'
+[ 27%] Built target ament_cmake_python_build_clearpath_motor_msgs_egg

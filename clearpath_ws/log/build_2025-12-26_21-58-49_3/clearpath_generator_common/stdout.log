@@ -1,0 +1,86 @@
+[  0%] Built target ament_cmake_python_symlink_clearpath_generator_common
+[100%] Built target moveit_collision_updater
+running egg_info
+writing clearpath_generator_common.egg-info/PKG-INFO
+writing dependency_links to clearpath_generator_common.egg-info/dependency_links.txt
+writing top-level names to clearpath_generator_common.egg-info/top_level.txt
+reading manifest file 'clearpath_generator_common.egg-info/SOURCES.txt'
+writing manifest file 'clearpath_generator_common.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_clearpath_generator_common_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/clearpath_generator_common/generate_description
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/clearpath_generator_common/generate_discovery_server
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/clearpath_generator_common/generate_bash
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/clearpath_generator_common/generate_semantic_description
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/clearpath_generator_common/generate_vcan
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/clearpath_generator_common/generate_zenoh_router
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/environment/pythonpath.sh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/environment/pythonpath.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common-2.8.2-py3.12.egg-info/PKG-INFO
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common-2.8.2-py3.12.egg-info/SOURCES.txt
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common-2.8.2-py3.12.egg-info/dependency_links.txt
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common-2.8.2-py3.12.egg-info/top_level.txt
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/__init__.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/bash/__init__.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/bash/generate_bash
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/bash/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/bash/writer.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/common.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/__init__.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/attachments.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/generate_description
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/links.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/manipulators.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/mounts.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/platform.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/sensors.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description/writer.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/discovery_server/generate_discovery_server
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/discovery_server/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/launch/__init__.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/launch/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/launch/writer.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/package/__init__.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/package/writer.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/param/__init__.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/param/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/param/manipulators.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/param/platform.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/param/writer.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/ros.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/semantic_description/__init__.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/semantic_description/generate_semantic_description
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/semantic_description/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/semantic_description/manipulators.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/vcan/generate_vcan
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/vcan/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/zenoh_router/generate_zenoh_router
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/zenoh_router/generator.py
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/ament_index/resource_index/package_run_dependencies/clearpath_generator_common
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/ament_index/resource_index/parent_prefix_path/clearpath_generator_common
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/environment/path.sh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/environment/path.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/local_setup.bash
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/local_setup.sh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/local_setup.zsh
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/local_setup.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/package.dsv
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/ament_index/resource_index/packages/clearpath_generator_common
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/cmake/clearpath_generator_commonConfig.cmake
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/cmake/clearpath_generator_commonConfig-version.cmake
+-- Up-to-date symlink: /root/clearpath_ws/install/clearpath_generator_common/share/clearpath_generator_common/package.xml
+-- Up-to-date: /root/clearpath_ws/install/clearpath_generator_common/lib/clearpath_generator_common/moveit_collision_updater
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/bash'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/description'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/discovery_server'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/launch'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/package'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/param'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/semantic_description'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/vcan'...
+Listing '/root/clearpath_ws/install/clearpath_generator_common/lib/python3.12/site-packages/clearpath_generator_common/zenoh_router'...

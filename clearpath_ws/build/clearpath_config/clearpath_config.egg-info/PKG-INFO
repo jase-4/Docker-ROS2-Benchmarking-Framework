@@ -1,0 +1,9 @@
+Metadata-Version: 2.1
+Name: clearpath-config
+Version: 2.8.1
+Summary: Clearpath Configuration YAML Parser and Writer
+Author: Luis Camero
+Author-email: lcamero@clearpathrobotics.com
+Maintainer: Luis Camero
+Maintainer-email: lcamero@clearpathrobotics.com
+License: BSD-3

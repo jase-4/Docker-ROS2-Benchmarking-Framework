@@ -1,0 +1,15 @@
+[4.053s] Invoking command in '/root/clearpath_ws/build/clearpath_config': PYTHONPATH=/root/clearpath_ws/build/clearpath_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/clearpath_config/build --no-deps symlink_data
+[4.647s] running develop
+[5.041s] running egg_info
+[5.071s] writing clearpath_config.egg-info/PKG-INFO
+[5.071s] writing dependency_links to clearpath_config.egg-info/dependency_links.txt
+[5.071s] writing requirements to clearpath_config.egg-info/requires.txt
+[5.071s] writing top-level names to clearpath_config.egg-info/top_level.txt
+[5.143s] reading manifest file 'clearpath_config.egg-info/SOURCES.txt'
+[5.149s] writing manifest file 'clearpath_config.egg-info/SOURCES.txt'
+[5.184s] running build_ext
+[5.184s] Creating /root/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages/clearpath-config.egg-link (link to .)
+[5.185s] 
+[5.185s] Installed /root/clearpath_ws/build/clearpath_config
+[5.185s] running symlink_data
+[5.238s] Invoked command in '/root/clearpath_ws/build/clearpath_config' returned '0': PYTHONPATH=/root/clearpath_ws/build/clearpath_config/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/root/clearpath_ws/install/clearpath_config/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /root/clearpath_ws/build/clearpath_config/build --no-deps symlink_data

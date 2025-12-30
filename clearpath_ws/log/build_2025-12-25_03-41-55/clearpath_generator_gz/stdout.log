@@ -1,0 +1,81 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Configured 'flake8' exclude dirs and/or files: 
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done (0.9s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/clearpath_ws/build/clearpath_generator_gz
+Built target ament_cmake_python_symlink_clearpath_generator_gz
+running egg_info
+creating clearpath_generator_gz.egg-info
+writing clearpath_generator_gz.egg-info/PKG-INFO
+writing dependency_links to clearpath_generator_gz.egg-info/dependency_links.txt
+writing top-level names to clearpath_generator_gz.egg-info/top_level.txt
+writing manifest file 'clearpath_generator_gz.egg-info/SOURCES.txt'
+reading manifest file 'clearpath_generator_gz.egg-info/SOURCES.txt'
+writing manifest file 'clearpath_generator_gz.egg-info/SOURCES.txt'
+Built target ament_cmake_python_build_clearpath_generator_gz_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/clearpath_generator_gz/generate_launch
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/clearpath_generator_gz/ptz_controller_node
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/clearpath_generator_gz/generate_param
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/pythonpath.sh
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/pythonpath.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.7.1-py3.12.egg-info/PKG-INFO
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.7.1-py3.12.egg-info/SOURCES.txt
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.7.1-py3.12.egg-info/dependency_links.txt
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz-2.7.1-py3.12.egg-info/top_level.txt
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/__init__.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/__init__.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/generate_launch
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/generator.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/sensors.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/nodes/ptz_controller_node
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/__init__.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/generate_param
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/generator.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/sensors.py
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/ament_index/resource_index/package_run_dependencies/clearpath_generator_gz
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/ament_index/resource_index/parent_prefix_path/clearpath_generator_gz
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/ament_prefix_path.sh
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/ament_prefix_path.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/path.sh
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/environment/path.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.bash
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.sh
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.zsh
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/local_setup.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/package.dsv
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/ament_index/resource_index/packages/clearpath_generator_gz
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/cmake/clearpath_generator_gzConfig.cmake
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/cmake/clearpath_generator_gzConfig-version.cmake
+-- Symlinking: /root/clearpath_ws/install/clearpath_generator_gz/share/clearpath_generator_gz/package.xml
+Listing '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz'...
+Compiling '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/__init__.py'...
+Listing '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch'...
+Compiling '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/__init__.py'...
+Compiling '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/generator.py'...
+Compiling '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/launch/sensors.py'...
+Listing '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/nodes'...
+Listing '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param'...
+Compiling '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/__init__.py'...
+Compiling '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/generator.py'...
+Compiling '/root/clearpath_ws/install/clearpath_generator_gz/lib/python3.12/site-packages/clearpath_generator_gz/param/sensors.py'...

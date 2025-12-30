@@ -1,0 +1,15 @@
+/root/clearpath_ws/install/clearpath_description/share/ament_index/resource_index/package_run_dependencies/clearpath_description
+/root/clearpath_ws/install/clearpath_description/share/ament_index/resource_index/parent_prefix_path/clearpath_description
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/environment/ament_prefix_path.sh
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/environment/ament_prefix_path.dsv
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/environment/path.sh
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/environment/path.dsv
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/local_setup.bash
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/local_setup.sh
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/local_setup.zsh
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/local_setup.dsv
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/package.dsv
+/root/clearpath_ws/install/clearpath_description/share/ament_index/resource_index/packages/clearpath_description
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/cmake/clearpath_descriptionConfig.cmake
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/cmake/clearpath_descriptionConfig-version.cmake
+/root/clearpath_ws/install/clearpath_description/share/clearpath_description/package.xml

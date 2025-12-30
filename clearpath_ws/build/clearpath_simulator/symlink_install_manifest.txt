@@ -1,0 +1,15 @@
+/root/clearpath_ws/install/clearpath_simulator/share/ament_index/resource_index/package_run_dependencies/clearpath_simulator
+/root/clearpath_ws/install/clearpath_simulator/share/ament_index/resource_index/parent_prefix_path/clearpath_simulator
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/ament_prefix_path.sh
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/ament_prefix_path.dsv
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/path.sh
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/environment/path.dsv
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.bash
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.sh
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.zsh
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/local_setup.dsv
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/package.dsv
+/root/clearpath_ws/install/clearpath_simulator/share/ament_index/resource_index/packages/clearpath_simulator
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/cmake/clearpath_simulatorConfig.cmake
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/cmake/clearpath_simulatorConfig-version.cmake
+/root/clearpath_ws/install/clearpath_simulator/share/clearpath_simulator/package.xml
